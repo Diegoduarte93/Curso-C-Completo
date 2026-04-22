@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Diego Duarte\\Documents\\Curso C# Completo\\EstruturaCondicional\\Exercicio6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{348DA6C9-2DAD-4CB0-AAD2-DDD5B5604510}|Exercicio6\\Exercicio6.csproj|c:\\users\\diego duarte\\documents\\curso c# completo\\estruturacondicional\\exercicio6\\exercicio6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{348DA6C9-2DAD-4CB0-AAD2-DDD5B5604510}|Exercicio6\\Exercicio6.csproj|solutionrelative:exercicio6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Diego Duarte\\Documents\\Curso C# Completo\\EstruturaCondicional\\Exercicio6\\Exercicio6\\Program.cs",
+              "RelativeDocumentMoniker": "Exercicio6\\Program.cs",
+              "ToolTip": "C:\\Users\\Diego Duarte\\Documents\\Curso C# Completo\\EstruturaCondicional\\Exercicio6\\Exercicio6\\Program.cs",
+              "RelativeToolTip": "Exercicio6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T12:50:37.738Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
